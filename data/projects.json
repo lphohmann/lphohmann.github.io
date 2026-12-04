@@ -1,0 +1,57 @@
+{
+  "skills": [
+    { "name": "Python", "color": "#3498db" },
+    { "name": "R", "color": "#e67e22" },
+    { "name": "pandas", "color": "#d35486" },
+    { "name": "NumPy", "color": "#9b59b6" },
+    { "name": "scikit-learn", "color": "#d4a017" },
+    { "name": "PyTorch", "color": "#e74c3c" }
+  ],
+  "projects": [
+    {
+      "id": "phd-her2e",
+      "title": "HER2-enriched subtype in ER+/HER2- breast cancer",
+      "color": "#148f77",
+      "summary": "R analysis code for a study of the HER2-enriched intrinsic subtype in ER+/HER2- breast cancer, covering clinical, transcriptomic, genomic and copy-number analyses.",
+      "tags": ["R"],
+      "repo": "lphohmann/PhD_HER2E",
+      "snippets": []
+    },
+    {
+      "id": "phd-basal",
+      "title": "Basal-like tumors in ER+/HER2- breast cancer",
+      "color": "#2f6db5",
+      "summary": "Multi-omics profiling of Basal-like tumors in ER+/HER2- breast cancer to characterize their molecular landscape and clinical relevance.",
+      "tags": ["R"],
+      "repo": "lphohmann/PhD_Basal",
+      "snippets": []
+    },
+    {
+      "id": "predict-recurrence-methylation",
+      "title": "Methylation-based recurrence risk stratification",
+      "color": "#7e4fb5",
+      "summary": "Predicting breast cancer recurrence from DNA methylation: preprocessing, nested cross-validation and evaluation, with a focus on clinical applicability and external validation.",
+      "tags": ["R", "Python", "pandas", "NumPy", "scikit-learn"],
+      "repo": "lphohmann/Project_PredictRecurrence_Methylation",
+      "snippets": []
+    },
+    {
+      "id": "dl-protein-annotation",
+      "title": "Deep learning for microbial protein annotation",
+      "color": "#c0563b",
+      "summary": "A ResNet-152 classifier trained on KEGG-labelled microbial protein sequences, testing whether deep learning can replace similarity-based functional annotation.",
+      "tags": ["Python", "PyTorch"],
+      "repo": "lphohmann/Deep-Learning-based-functional-annotation-of-microbial-proteins",
+      "snippets": []
+    },
+    {
+      "id": "progenepredict",
+      "title": "Progenepredict: gene prediction in prokaryotes",
+      "color": "#b06a15",
+      "summary": "A tool for de novo gene prediction in prokaryotic genomes. It scans all reading frames for ORFs with a Shine-Dalgarno site near the start codon.",
+      "tags": ["Python", "NumPy"],
+      "repo": "lphohmann/Progenepredict",
+      "snippets": []
+    }
+  ]
+}
