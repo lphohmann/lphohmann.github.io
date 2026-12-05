@@ -199,7 +199,6 @@ async function renderDetail(root) {
     snippets.length ? el('h2', { text: 'Key code' }) : null,
     ...snippets,
     el('h2', { text: 'README' }),
-    el('p', { class: 'muted', text: 'Rendered live from the repository, so it is always current.' }),
     readmeBox
   ].filter(Boolean));
 

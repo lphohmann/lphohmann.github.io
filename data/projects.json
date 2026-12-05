@@ -40,7 +40,7 @@
       "title": "Deep learning for microbial protein annotation",
       "color": "#c0563b",
       "summary": "A ResNet-152 classifier trained on KEGG-labelled microbial protein sequences, testing whether deep learning can replace similarity-based functional annotation.",
-      "tags": ["Python", "PyTorch"],
+      "tags": ["Python", "PyTorch", "NumPy","scikit-learn"],
       "repo": "lphohmann/Deep-Learning-based-functional-annotation-of-microbial-proteins",
       "snippets": []
     },
