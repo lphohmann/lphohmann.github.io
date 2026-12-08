@@ -358,3 +358,65 @@ code { font-family: "SF Mono", Menlo, Consolas, monospace; }
   .profile-card { position: static; width: auto; box-shadow: none; border: none; }
   .topbar { display: none; }
 }
+
+/* ---------------------------
+   Entry lists (Highlights, Publications, Background, Conferences)
+   One white card per section; each row = date column + body.
+---------------------------- */
+.entries {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  box-shadow: var(--shadow);
+}
+.entry {
+  display: grid;
+  grid-template-columns: 110px 1fr;
+  gap: 16px;
+  padding: 16px 22px;
+  border-top: 1px solid var(--border);
+}
+.entry:first-child { border-top: 0; }
+.entry-date {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--accent-dark);
+  padding-top: 2px;
+}
+.entry-body strong { display: block; line-height: 1.4; }
+.entry-body p { margin: 4px 0 0; font-size: 0.9rem; }
+.entry-body .authors { color: var(--muted); }
+.entry-body .authors b { color: var(--text); }
+.entry-body .venue { font-style: italic; }
+.pill {
+  display: inline-block;
+  margin-left: 6px;
+  padding: 1px 9px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  font-style: normal;
+  border-radius: 999px;
+  color: var(--accent-dark);
+  background: rgba(26, 188, 156, 0.14);
+  border: 1px solid rgba(26, 188, 156, 0.4);
+}
+
+/* anchored sections clear the sticky bar when jumped to */
+.section { scroll-margin-top: 70px; }
+
+@media (max-width: 640px) {
+  .entry { grid-template-columns: 1fr; gap: 2px; padding: 14px 16px; }
+}
+
+/* sub-headings inside a section (Background: Education / Grants / Memberships) */
+.section h3.sub { margin: 28px 0 10px; font-size: 0.95rem; color: var(--muted); }
+.section h3.sub:first-of-type { margin-top: 0; }
+
+/* thesis entry: set apart from regular papers */
+.entry--featured { background: rgba(26, 188, 156, 0.06); box-shadow: inset 4px 0 0 var(--accent); border-radius: 10px 10px 0 0; }
+.entry--featured .pill { background: var(--accent-dark); border-color: var(--accent-dark); color: #fff; }
+a.pill:hover { color: #fff; filter: brightness(1.12); text-decoration: none; }
+a.pill::after { content: " \2197"; }

@@ -1,0 +1,77 @@
+{
+  "highlightAuthor": "Hohmann L",
+  "entries": [
+    {
+      "date": "2026",
+      "featured": true,
+      "title": "Precision Oncology in Breast Cancer: Multi-Omics Molecular Profiling and DNA Methylation-Based Prognostics",
+      "venue": "Doctoral thesis (compilation), Department of Laboratory Medicine, Lund University",
+      "badges": [
+        {
+          "label": "PhD Thesis",
+          "url": "https://lup.lub.lu.se/search/files/248588795/PhD_Thesis_Hohmann.pdf"
+        }
+      ]
+    },
+    {
+      "date": "2025",
+      "title": "Molecular profiling of the Basal-like intrinsic molecular subtype in primary ER-positive HER2-negative breast cancer",
+      "authors": [
+        "Hohmann L",
+        "Nacer DF",
+        "Aine M",
+        "Memari Y",
+        "Black D",
+        "Bowden R",
+        "Davies HR",
+        "Borg Å",
+        "Vallon-Christersson J",
+        "Nik-Zainal S",
+        "Staaf J"
+      ],
+      "venue": "Genome Medicine, 17:146",
+      "badges": [
+        "First author"
+      ]
+    },
+    {
+      "date": "2025",
+      "title": "Genomic characterization of the HER2-enriched intrinsic molecular subtype in primary ER-positive HER2-negative breast cancer",
+      "authors": [
+        "Hohmann L",
+        "Sigurjonsdottir K",
+        "Campos AB",
+        "Nacer DF",
+        "Veerla S",
+        "Rosengren F",
+        "Reddy PT",
+        "Häkkinen J",
+        "Nordborg N",
+        "Vallon-Christersson J",
+        "Memari Y",
+        "Black D",
+        "Bowden R",
+        "Davies HR",
+        "Borg Å",
+        "Nik-Zainal S",
+        "Staaf J"
+      ],
+      "venue": "Nature Communications, 16:2208",
+      "badges": [
+        "First author"
+      ]
+    },
+    {
+      "date": "2023",
+      "title": "Perturbation and stability of PAM50 subtyping in population-based primary invasive breast cancer",
+      "authors": [
+        "Veerla S",
+        "Hohmann L",
+        "Nacer DF",
+        "Vallon-Christersson J",
+        "Staaf J"
+      ],
+      "venue": "npj Breast Cancer, 9:83"
+    }
+  ]
+}

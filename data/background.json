@@ -1,0 +1,27 @@
+{
+  "groups": [
+    {
+      "heading": "Education",
+      "entries": [
+        { "date": "2022–2026", "title": "PhD in Medical Science", "text": "Lund University, Faculty of Medicine, Division of Translational Cancer Research (Breast & Lung Cancer Group). Research stay at Institut Curie, Paris (2025–2026)." },
+        { "date": "2020–2022", "title": "MSc in Bioinformatics", "text": "Lund University, Faculty of Science." },
+        { "date": "2017–2020", "title": "BSc in Biomedical Sciences", "text": "Maastricht University, Faculty of Health, Medicine and Life Sciences (FHML Honours Programme, 2018–2020)." }
+      ]
+    },
+    {
+      "heading": "Grants",
+      "entries": [
+        { "date": "2025–2026", "title": "Erasmus+ Traineeship Grant", "text": "For the research stay at Institut Curie, Paris." },
+        { "date": "2024", "title": "Travel Grant", "text": "John and Augusta Perssons Foundation." },
+        { "date": "2023", "title": "Travel Grant", "text": "John and Augusta Perssons Foundation." }
+      ]
+    },
+    {
+      "heading": "Affiliations",
+      "entries": [
+        { "date": "Alumnus", "title": "Swedish Research School in Medical Bioinformatics" },
+        { "date": "Alumnus", "title": "FHML Honours Programme, Maastricht University" }
+      ]
+    }
+  ]
+}

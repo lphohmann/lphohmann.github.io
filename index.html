@@ -13,6 +13,10 @@
     <ul>
       <li><a href="#about" class="nav-link">About</a></li>
       <li><a href="#projects" class="nav-link">Projects</a></li>
+      <li><a href="#publications" class="nav-link">Publications</a></li>
+      <li><a href="#seminars" class="nav-link">Seminars</a></li>
+      <li><a href="#conferences" class="nav-link">Conferences</a></li>
+      <li><a href="#background" class="nav-link">Background</a></li>
     </ul>
   </nav>
 </header>
@@ -39,19 +43,27 @@
 </aside>
 
 <main class="container">
+
+  <!-- ABOUT -->
   <section id="about" class="section">
     <h1>About</h1>
     <p>
-      This website showcases projects exploring computational biology,
-      bioinformatics, data science and machine learning. The projects cover
-      a range of applications, from multi-omics analysis and molecular
-      profiling in cancer research to statistical modelling, predictive
-      analytics and deep learning. It serves as a collection of research
-      projects, computational approaches and practical applications,
-      with links to the corresponding code.
+      I am a computational biologist with a PhD in Medical Science from Lund
+      University (Division of Translational Cancer Research), completed in
+      August 2026. My work centres on multi-omics analysis and machine learning
+      for precision oncology: integrating whole-genome sequencing, RNA-seq,
+      DNA methylation and clinical outcome data to understand the molecular
+      subtypes of breast cancer, and to build prognostic models that hold up
+      in external validation.
+    </p>
+    <p>
+      During my doctorate I spent a research stay at Institut Curie in Paris
+      (2025&ndash;2026) and am an alumnus of the Swedish Research School in Medical Bioinformatics. This site collects the projects behind that
+      work, with links to the code.
     </p>
   </section>
 
+  <!-- PROJECTS (unchanged; rendered by js/projects.js) -->
   <section id="projects" class="section">
     <h2>Projects</h2>
     <div class="filter-row">
@@ -66,9 +78,32 @@
       <p class="muted">Loading projects…</p>
     </div>
   </section>
+
+  <!-- Sections below are filled from data/<name>.json by js/content.js -->
+  <section id="publications" class="section">
+    <h2>Publications</h2>
+    <div data-content="publications"><p class="muted">Loading…</p></div>
+  </section>
+
+  <section id="seminars" class="section">
+    <h2>Recent seminars</h2>
+    <div data-content="seminars"><p class="muted">Loading…</p></div>
+  </section>
+
+  <section id="conferences" class="section">
+    <h2>Conferences</h2>
+    <div data-content="conferences"><p class="muted">Loading…</p></div>
+  </section>
+
+  <section id="background" class="section">
+    <h2>Background</h2>
+    <div data-content="background"><p class="muted">Loading…</p></div>
+  </section>
+
 </main>
 
 <script src="js/projects.js"></script>
+<script src="js/content.js"></script>
 <script src="js/script.js"></script>
 </body>
 </html>
