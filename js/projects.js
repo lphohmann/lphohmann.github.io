@@ -48,12 +48,13 @@ function applyFilter() {
   document.querySelectorAll('button.tag[data-skill]').forEach(b =>
     b.setAttribute('aria-pressed', String(selected.has(b.dataset.skill))));
 
-  // highlight projects that use ANY selected skill, dim the rest
+  // highlight projects that use ALL selected skills (AND), dim the rest
   let matches = 0;
   document.querySelectorAll('.project[data-tags]').forEach(card => {
     const tags = card.dataset.tags.split('|');
-    const hit = [...selected].some(s => tags.includes(s));
-    card.classList.toggle('match', selected.size > 0 && hit);
+    // every() on an empty selection is true, so only count a hit when something is selected
+    const hit = selected.size > 0 && [...selected].every(s => tags.includes(s));
+    card.classList.toggle('match', hit);
     card.classList.toggle('dim', selected.size > 0 && !hit);
     if (hit) matches++;
   });
@@ -61,9 +62,10 @@ function applyFilter() {
   const status = document.getElementById('filter-status');
   const clear = document.getElementById('filter-clear');
   if (status) {
-    status.textContent = selected.size
-      ? `${matches} project${matches === 1 ? '' : 's'} use ${[...selected].join(' or ')}`
-      : '';
+    const names = [...selected].join(' + ');
+    status.textContent = !selected.size ? ''
+      : matches === 0 ? `No project uses ${names} together`
+      : `${matches} project${matches === 1 ? '' : 's'} use${matches === 1 ? 's' : ''} ${names}`;
   }
   if (clear) clear.hidden = selected.size === 0;
 }
