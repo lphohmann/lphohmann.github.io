@@ -416,7 +416,6 @@ code { font-family: "SF Mono", Menlo, Consolas, monospace; }
 .section h3.sub:first-of-type { margin-top: 0; }
 
 /* thesis entry: set apart from regular papers */
-.entry--featured { background: rgba(26, 188, 156, 0.06); box-shadow: inset 4px 0 0 var(--accent); border-radius: 10px 10px 0 0; }
 .entry--featured .pill { background: var(--accent-dark); border-color: var(--accent-dark); color: #fff; }
 a.pill:hover { color: #fff; filter: brightness(1.12); text-decoration: none; }
 a.pill::after { content: " \2197"; }
