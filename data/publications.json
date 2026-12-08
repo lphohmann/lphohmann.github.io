@@ -5,7 +5,10 @@
       "date": "2026",
       "featured": true,
       "title": "Precision Oncology in Breast Cancer: Multi-Omics Molecular Profiling and DNA Methylation-Based Prognostics",
-      "venue": "Doctoral thesis (compilation), Department of Laboratory Medicine, Lund University",
+      "authors": [
+        "Hohmann L"
+      ],
+      "venue": "Doctoral Thesis (compilation), Department of Laboratory Medicine, Lund University, Faculty of Medicine",
       "badges": [
         {
           "label": "PhD Thesis",
