@@ -117,6 +117,8 @@ h4 { margin: 0 0 4px; font-size: 1rem; }
 .contact-list { display: flex; flex-direction: column; gap: 8px; font-size: 0.9rem; }
 .contact-link { display: inline-flex; align-items: center; gap: 8px; font-weight: 500; }
 .contact-link svg { width: 16px; height: 16px; flex: 0 0 16px; }
+.spoken { margin: 16px 0 0; padding-top: 12px; border-top: 1px solid var(--border); font-size: 0.85rem; }
+.spoken-label { margin-right: 6px; font-size: 0.72rem; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; color: var(--muted); }
 
 /* ---------------------------
    Language / library tags (filter)
@@ -338,7 +340,7 @@ code { font-family: "SF Mono", Menlo, Consolas, monospace; }
 
   .profile-card { margin: 12px; padding: 16px; }
   .profile-photo { max-width: 160px; margin: 0 auto 12px; }
-  .name, .role, .profile-bio { text-align: center; }
+  .name, .role, .profile-bio, .spoken { text-align: center; }
   .contact-list { align-items: center; }
 
   h1 { font-size: 1.8rem; }
