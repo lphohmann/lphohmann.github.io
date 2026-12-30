@@ -37,11 +37,11 @@
     },
     {
       "id": "dl-protein-annotation",
-      "title": "Deep learning for microbial protein annotation",
+      "title": "Protein function prediction with deep learning",
       "color": "#c0563b",
-      "summary": "A ResNet-152 classifier trained on KEGG-labelled microbial protein sequences, testing whether deep learning can replace similarity-based functional annotation.",
-      "tags": ["Python", "PyTorch", "NumPy","scikit-learn"],
-      "repo": "lphohmann/Deep-Learning-based-functional-annotation-of-microbial-proteins",
+      "summary": "Predicting the function of microbial proteins from their sequence, comparing a ResNet trained from scratch with the protein language model ESM-2.",
+      "tags": ["Python", "pandas", "NumPy", "scikit-learn", "PyTorch"],
+      "repo": "lphohmann/functional-protein-annotation",
       "snippets": []
     },
     {
