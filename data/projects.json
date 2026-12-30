@@ -37,7 +37,7 @@
     },
     {
       "id": "dl-protein-annotation",
-      "title": "Protein function prediction with deep learning",
+      "title": "Deep learning for microbial protein annotation",
       "color": "#c0563b",
       "summary": "Predicting the function of microbial proteins from their sequence, comparing a ResNet trained from scratch with the protein language model ESM-2.",
       "tags": ["Python", "pandas", "NumPy", "scikit-learn", "PyTorch"],
